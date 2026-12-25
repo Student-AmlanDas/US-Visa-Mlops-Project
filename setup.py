@@ -1,4 +1,4 @@
-from setuptools import setup, find_packages
+from setuptools import setup, find_packages  # pyright: ignore[reportMissingModuleSource]
 
 setup(
     name="us_visa",
